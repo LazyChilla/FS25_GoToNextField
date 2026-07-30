@@ -1,0 +1,27 @@
+name: "💡 Wunsch / Feature request"
+description: "Eine Idee oder Verbesserung. / An idea or improvement."
+title: "[Wunsch]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Beschreibe bitte das **Ziel**, nicht nur den gewünschten Knopf —
+        oft gibt es einen einfacheren Weg dorthin.
+        Please describe the **goal**, not just the desired button.
+  - type: textarea
+    id: goal
+    attributes:
+      label: "Was möchtest du erreichen? / What do you want to achieve?"
+      description: "Das Ziel / der Nutzen, nicht die konkrete Umsetzung."
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Wie könnte das aussehen? (optional)"
+  - type: input
+    id: existing
+    attributes:
+      label: "Kennst du einen Mod, der das schon macht? (optional)"
+      placeholder: "Name / Link"

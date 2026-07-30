@@ -1,0 +1,84 @@
+name: "🐞 Fehler melden / Bug report"
+description: "Etwas funktioniert nicht wie erwartet. / Something doesn't work as expected."
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für den Bericht! Ohne **log.txt** kann leider niemand helfen.
+        Thanks! Without **log.txt** nobody can help.
+  - type: input
+    id: modversion
+    attributes:
+      label: "Mod-Version / Mod version"
+      description: "Steht im HUD (oben) bzw. in der modDesc, z.B. 1.0.0.0"
+      placeholder: "1.0.0.0"
+    validations:
+      required: true
+  - type: input
+    id: gameversion
+    attributes:
+      label: "FS25-Version / game version"
+      description: "Steht oben in der log.txt (Game-Version)."
+      placeholder: "1.21.x"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "Einzel- oder Mehrspieler / SP or MP"
+      options:
+        - "Einzelspieler / Singleplayer"
+        - "Mehrspieler – Host / Multiplayer – host"
+        - "Mehrspieler – Client / Multiplayer – client"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "Was ist passiert? / What happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Was hast du erwartet? / What did you expect?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Schritte zum Nachstellen / Steps to reproduce"
+      placeholder: |
+        1. Gerät X anbauen
+        2. Shift+N drücken
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: implement
+    attributes:
+      label: "Betroffenes Gerät/Fahrzeug (optional)"
+      placeholder: "z.B. DALBO Walze, Krone Ballenwagen ..."
+  - type: input
+    id: othermods
+    attributes:
+      label: "Andere aktive Mods (optional)"
+      placeholder: "z.B. Precision Farming, Courseplay ..."
+  - type: textarea
+    id: log
+    attributes:
+      label: "log.txt (PFLICHT / REQUIRED)"
+      description: "Ganze Datei anhängen oder Inhalt einfügen. Pfad: Dokumente\\My Games\\FarmingSimulator2025\\log.txt"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Gegenprüfung / checks"
+      options:
+        - label: "Ich nutze die neueste Version des Mods. / I use the latest version."
+          required: true
+        - label: "Ich habe die log.txt angehängt. / I attached the log.txt."
+          required: true
