@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="111">
+    <author>LazyChilla</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Go To Next Field</en>
+        <de>Zum naechsten Feld</de>
+        <fr>Aller au champ suivant</fr>
+        <it>Vai al campo successivo</it>
+        <es>Ir al siguiente campo</es>
+        <pt>Ir para o proximo campo</pt>
+    </title>
+    <description>
+        <en><![CDATA[At the press of a key (Shift+N), shows which of your own fields to work next with the attached implement - plough, cultivator, seeder, sprayer, lime, fertiliser, weeder/hoe, roller, stones, mowing/harvest, baling. Two colours: blue = Giants soil map, yellow = GoTo recommendation, green = both. A red [!] warns when a field may only be driven on with care wheels. Adjustable display thresholds (fertiliser/lime/stones) in the settings menu. Precision Farming aware.
+
+Multiplayer: supported as a display mod (not yet tested in multiplayer).
+
+SUPPORT: Please report bugs and requests only via GitHub, always with log.txt:
+https://github.com/LazyChilla/FS25_GoToNextField/issues
+Without log.txt nobody can help. No support via comments on download pages.]]></en>
+        <de><![CDATA[Zeigt auf Knopfdruck (Shift+N), welches eigene Feld als naechstes mit dem angebauten Geraet bearbeitet werden soll - Pflug, Grubber, Saeen, Spritze, Kalk, Duenger, Striegel/Hacke, Walze, Steine, Maehen/Ernte, Pressen. Zwei Farben: blau = Giants-Bodenkarte, gelb = GoTo-Empfehlung, gruen = beide. Ein rotes [!] warnt, wenn ein Feld nur mit Pflegereifen befahren werden darf. Einstellbare Anzeige-Schwellen (Duenger/Kalk/Steine) im Einstellungsmenue. Precision Farming wird beruecksichtigt.
+
+Multiplayer: als Anzeige-Mod unterstuetzt (noch nicht im Multiplayer getestet).
+
+SUPPORT: Fehler und Wuensche bitte ausschliesslich ueber GitHub melden, immer mit log.txt:
+https://github.com/LazyChilla/FS25_GoToNextField/issues
+Ohne log.txt kann niemand helfen. Kein Support ueber Kommentare auf Download-Seiten.]]></de>
+        <fr><![CDATA[D'une touche (Shift+N), affiche quel champ vous appartenant travailler ensuite avec l'outil attele - charrue, cultivateur, semoir, pulverisateur, chaux, engrais, herse etrille/bineuse, rouleau, pierres, fauchage/recolte, pressage. Deux couleurs : bleu = carte des sols Giants, jaune = recommandation GoTo, vert = les deux. Un [!] rouge avertit lorsqu'un champ ne peut etre traverse qu'avec des pneus de soin. Seuils d'affichage reglables (engrais/chaux/pierres) dans le menu des reglages. Compatible Precision Farming.
+
+Multijoueur : pris en charge comme mod d'affichage (pas encore teste en multijoueur).
+
+SUPPORT : Merci de signaler bugs et demandes uniquement via GitHub, toujours avec log.txt :
+https://github.com/LazyChilla/FS25_GoToNextField/issues
+Sans log.txt personne ne peut aider. Pas de support via les commentaires des pages de telechargement.]]></fr>
+        <it><![CDATA[Con un tasto (Shift+N) mostra quale dei tuoi campi lavorare per primo con l'attrezzo agganciato - aratro, coltivatore, seminatrice, irroratrice, calce, fertilizzante, erpice strigliatore/sarchiatrice, rullo, pietre, sfalcio/raccolta, imballatura. Due colori: blu = mappa del suolo Giants, giallo = consiglio GoTo, verde = entrambi. Un [!] rosso avverte quando un campo puo essere percorso solo con ruote da cura. Soglie di visualizzazione regolabili (fertilizzante/calce/pietre) nel menu impostazioni. Compatibile con Precision Farming.
+
+Multiplayer: supportato come mod di visualizzazione (non ancora testato in multiplayer).
+
+SUPPORTO: Segnala bug e richieste solo tramite GitHub, sempre con log.txt:
+https://github.com/LazyChilla/FS25_GoToNextField/issues
+Senza log.txt nessuno puo aiutare. Nessun supporto tramite commenti sulle pagine di download.]]></it>
+        <es><![CDATA[Con una tecla (Shift+N) muestra que campo propio trabajar a continuacion con el apero enganchado - arado, cultivador, sembradora, pulverizador, cal, abono, grada de peine/binadora, rodillo, piedras, siega/cosecha, empacado. Dos colores: azul = mapa de suelo de Giants, amarillo = recomendacion GoTo, verde = ambos. Un [!] rojo avisa cuando un campo solo puede pisarse con neumaticos de cuidado. Umbrales de visualizacion ajustables (abono/cal/piedras) en el menu de ajustes. Compatible con Precision Farming.
+
+Multijugador: compatible como mod de visualizacion (aun no probado en multijugador).
+
+SOPORTE: Informa de errores y peticiones solo por GitHub, siempre con log.txt:
+https://github.com/LazyChilla/FS25_GoToNextField/issues
+Sin log.txt nadie puede ayudar. Sin soporte por comentarios en las paginas de descarga.]]></es>
+        <pt><![CDATA[Com uma tecla (Shift+N) mostra qual dos seus campos trabalhar a seguir com o implemento acoplado - arado, cultivador, semeadora, pulverizador, cal, adubo, sacho/enxada, rolo, pedras, corte/colheita, enfardamento. Duas cores: azul = mapa de solo da Giants, amarelo = recomendacao GoTo, verde = ambos. Um [!] vermelho avisa quando um campo so pode ser percorrido com pneus de cuidado. Limiares de exibicao ajustaveis (adubo/cal/pedras) no menu de definicoes. Compativel com Precision Farming.
+
+Multijogador: suportado como mod de exibicao (ainda nao testado em multijogador).
+
+SUPORTE: Reporte erros e pedidos apenas via GitHub, sempre com log.txt:
+https://github.com/LazyChilla/FS25_GoToNextField/issues
+Sem log.txt ninguem pode ajudar. Sem suporte por comentarios nas paginas de download.]]></pt>
+    </description>
+    <iconFilename>modIcon.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <actions>
+        <action name="GOTONEXTFIELD_TOGGLE" axisType="HALF" />
+    </actions>
+
+    <inputBinding>
+        <actionBinding action="GOTONEXTFIELD_TOGGLE">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lshift KEY_n" />
+        </actionBinding>
+    </inputBinding>
+
+    <l10n filenamePrefix="languages/l10n" />
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/GoToNextField.lua" />
+    </extraSourceFiles>
+</modDesc>
