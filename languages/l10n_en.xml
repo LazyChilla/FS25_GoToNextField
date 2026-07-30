@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<l10n>
+    <texts>
+        <text name="input_GOTONEXTFIELD_TOGGLE" text="Toggle Next Field Display" />
+        <text name="ui_gtf_noVehicle" text="No vehicle" />
+        <text name="ui_gtf_noImplement" text="No matching implement" />
+        <text name="ui_gtf_noFarmlandManager" text="farmlandManager missing" />
+        <text name="ui_gtf_autoloadNotConfigured" text="Trailer is not configured for autoload (workshop)" />
+        <text name="ui_gtf_autoloadDisabled" text="Autoload is switched off on this vehicle (workshop)" />
+        <text name="ui_gtf_lbl_plow" text="Plowing" />
+        <text name="ui_gtf_lbl_cultivator" text="Cultivating" />
+        <text name="ui_gtf_lbl_sowing" text="Sowing" />
+        <text name="ui_gtf_lbl_lime" text="Liming" />
+        <text name="ui_gtf_lbl_herbicide" text="Herbicide" />
+        <text name="ui_gtf_lbl_fertilizer" text="Fertilizing" />
+        <text name="ui_gtf_lbl_sprayer" text="Sprayer" />
+        <text name="ui_gtf_lbl_hoe" text="Hoeing" />
+        <text name="ui_gtf_lbl_harrow" text="Harrowing" />
+        <text name="ui_gtf_lbl_mow" text="Mowing" />
+        <text name="ui_gtf_lbl_harvest" text="Harvesting" />
+        <text name="ui_gtf_lbl_windrow" text="Windrowing" />
+        <text name="ui_gtf_lbl_tedder" text="Tedding" />
+        <text name="ui_gtf_lbl_baler" text="Baling" />
+        <text name="ui_gtf_lbl_roller" text="Rolling" />
+        <text name="ui_gtf_lbl_mulch" text="Mulching" />
+        <text name="ui_gtf_lbl_stones" text="Stones" />
+        <text name="ui_gtf_lbl_unknown" text="Unknown" />
+        <text name="ui_gtf_headerBales" text="[%s] %d fields:" />
+        <text name="ui_gtf_moreFields" text="  ... +%d more" />
+        <text name="ui_gtf_noBalesOwnFields" text="No bales on own fields" />
+        <text name="ui_gtf_noFieldExcluded" text="[%s] No field (%d hidden)" />
+        <text name="ui_gtf_noFieldOwn" text="[%s] No field (own: %d)" />
+        <text name="ui_gtf_hintExcluded" text=" | %d hidden" />
+        <text name="ui_gtf_header" text="[%s] %d fields%s:" />
+        <text name="ui_gtf_own" text="own" />
+        <text name="ui_gtf_ext" text="ext" />
+        <text name="ui_gtf_baleKindBoth" text="Bales" />
+        <text name="ui_gtf_baleKindRound" text="Round bales" />
+        <text name="ui_gtf_baleKindSquare" text="Square bales" />
+        <text name="ui_gtf_noLimeData" text="limeLevel=0" />
+        <text name="ui_gtf_noSprayData" text="sprayLvl=0" />
+        <text name="ui_gtf_stoneKatViel" text="LOTS!" />
+        <text name="ui_gtf_stoneKatViel2" text="lots" />
+        <text name="ui_gtf_stoneKatMittel" text="medium" />
+        <text name="ui_gtf_stoneKatWenig" text="few" />
+        <text name="ui_gtf_excludedSeparator" text="  -- hidden --" />
+        <text name="ui_gtf_legendBoth" text="Both" />
+        <text name="ui_gtf_hintSelectMode" text="Left = hide/show  |  Right = done  |  Hold key = exit mode" />
+        <text name="ui_gtf_hintToggleFields" text="Hold mod key: show/hide fields" />
+        <text name="ui_gtf_limeClientOnly" text="Lime: only reliable on the host (MP client)" />
+        <text name="ui_gtf_mapLabelsHide" text="Hide field labels" />
+        <text name="ui_gtf_mapLabelsShow" text="Show field labels" />
+        <text name="ui_gtf_confirmExclude" text="Hide field %s permanently?" />
+        <text name="ui_gtf_confirmShow" text="Show field %s again?" />
+        <text name="ui_gtf_confirmDone" text="Mark field %s as done (until next crop)?" />
+        <text name="ui_gtf_confirmUndone" text="Show field %s again (clear done)?" />
+        <text name="ui_gtf_doneMark" text="[done]" />
+        <text name="ui_gtf_careWarn" text="[!]" />
+        <text name="ui_gtf_careLegend" text="[!] Care wheels required" />
+        <text name="ui_gtf_settingsHeader" text="GoTo - Display thresholds" />
+        <text name="ui_gtf_setN" text="GoTo Fertilizer: N threshold (kg/ha)" />
+        <text name="ui_gtf_setLime" text="GoTo Lime: pH threshold" />
+        <text name="ui_gtf_setStone" text="GoTo Stones: threshold (%)" />
+        <text name="ui_gtf_setCare" text="GoTo Care-wheel warning [!]" />
+        <text name="ui_gtf_off" text="Off" />
+        <text name="ui_gtf_on" text="On" />
+        <text name="ui_gtf_ttN" text="Show field for fertilizing when nitrogen is below this value." />
+        <text name="ui_gtf_ttLime" text="Show field for liming when pH is below this value (Precision Farming only)." />
+        <text name="ui_gtf_ttStone" text="Show field for stone picking from this stone coverage." />
+        <text name="ui_gtf_ttCare" text="Show the red [!] warning when the crop would be destroyed by driving over it." />
+        <text name="ui_gtf_setLabels" text="GoTo Show map markers" />
+        <text name="ui_gtf_ttLabels" text="Show or hide GoTo field markers on the map." />
+    </texts>
+</l10n>

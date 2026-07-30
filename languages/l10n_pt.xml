@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<l10n>
+    <texts>
+        <text name="input_GOTONEXTFIELD_TOGGLE" text="Mostrar proximo campo" />
+        <text name="ui_gtf_noVehicle" text="Nenhum veiculo" />
+        <text name="ui_gtf_noImplement" text="Nenhuma implementacao compativel" />
+        <text name="ui_gtf_noFarmlandManager" text="farmlandManager em falta" />
+        <text name="ui_gtf_autoloadNotConfigured" text="O reboque nao esta configurado para carregamento automatico (oficina)" />
+        <text name="ui_gtf_autoloadDisabled" text="O carregamento automatico esta desligado neste veiculo (oficina)" />
+        <text name="ui_gtf_lbl_plow" text="Lavoura" />
+        <text name="ui_gtf_lbl_cultivator" text="Cultivo" />
+        <text name="ui_gtf_lbl_sowing" text="Sementeira" />
+        <text name="ui_gtf_lbl_lime" text="Calagem" />
+        <text name="ui_gtf_lbl_herbicide" text="Herbicida" />
+        <text name="ui_gtf_lbl_fertilizer" text="Fertilizacao" />
+        <text name="ui_gtf_lbl_sprayer" text="Pulverizador" />
+        <text name="ui_gtf_lbl_hoe" text="Sacha" />
+        <text name="ui_gtf_lbl_harrow" text="Gradagem" />
+        <text name="ui_gtf_lbl_mow" text="Corte" />
+        <text name="ui_gtf_lbl_harvest" text="Colheita" />
+        <text name="ui_gtf_lbl_windrow" text="Enleiramento" />
+        <text name="ui_gtf_lbl_tedder" text="Espalhamento" />
+        <text name="ui_gtf_lbl_baler" text="Enfardamento" />
+        <text name="ui_gtf_lbl_roller" text="Rolagem" />
+        <text name="ui_gtf_lbl_mulch" text="Trituracao" />
+        <text name="ui_gtf_lbl_stones" text="Pedras" />
+        <text name="ui_gtf_lbl_unknown" text="Desconhecido" />
+        <text name="ui_gtf_headerBales" text="[%s] %d campos:" />
+        <text name="ui_gtf_moreFields" text="  ... +%d mais" />
+        <text name="ui_gtf_noBalesOwnFields" text="Nenhum fardo nos campos proprios" />
+        <text name="ui_gtf_noFieldExcluded" text="[%s] Nenhum campo (%d ocultos)" />
+        <text name="ui_gtf_noFieldOwn" text="[%s] Nenhum campo (proprios: %d)" />
+        <text name="ui_gtf_hintExcluded" text=" | %d ocultos" />
+        <text name="ui_gtf_header" text="[%s] %d campos%s:" />
+        <text name="ui_gtf_own" text="proprio" />
+        <text name="ui_gtf_ext" text="externo" />
+        <text name="ui_gtf_baleKindBoth" text="Fardos" />
+        <text name="ui_gtf_baleKindRound" text="Fardos redondos" />
+        <text name="ui_gtf_baleKindSquare" text="Fardos quadrados" />
+        <text name="ui_gtf_noLimeData" text="limeLevel=0" />
+        <text name="ui_gtf_noSprayData" text="sprayLvl=0" />
+        <text name="ui_gtf_stoneKatViel" text="MUITAS!" />
+        <text name="ui_gtf_stoneKatViel2" text="muitas" />
+        <text name="ui_gtf_stoneKatMittel" text="medio" />
+        <text name="ui_gtf_stoneKatWenig" text="poucas" />
+        <text name="ui_gtf_excludedSeparator" text="  -- ocultos --" />
+        <text name="ui_gtf_legendBoth" text="Ambos" />
+        <text name="ui_gtf_hintSelectMode" text="Esquerdo = ocultar/mostrar  |  Direito = feito  |  Segurar tecla = sair" />
+        <text name="ui_gtf_hintToggleFields" text="Manter tecla do mod: mostrar/ocultar campos" />
+        <text name="ui_gtf_limeClientOnly" text="Cal: confiavel apenas no host (cliente MP)" />
+        <text name="ui_gtf_mapLabelsHide" text="Ocultar rotulos dos campos" />
+        <text name="ui_gtf_mapLabelsShow" text="Mostrar rotulos dos campos" />
+        <text name="ui_gtf_confirmExclude" text="Ocultar o campo %s permanentemente?" />
+        <text name="ui_gtf_confirmShow" text="Mostrar o campo %s novamente?" />
+        <text name="ui_gtf_confirmDone" text="Marcar o campo %s como feito (ate a proxima cultura)?" />
+        <text name="ui_gtf_confirmUndone" text="Mostrar o campo %s novamente (desfazer)?" />
+        <text name="ui_gtf_doneMark" text="[feito]" />
+        <text name="ui_gtf_careWarn" text="[!]" />
+        <text name="ui_gtf_careLegend" text="[!] Pneus de cuidado necessarios" />
+        <text name="ui_gtf_settingsHeader" text="GoTo - Limiares de exibicao" />
+        <text name="ui_gtf_setN" text="GoTo Adubo: limiar N (kg/ha)" />
+        <text name="ui_gtf_setLime" text="GoTo Cal: limiar pH" />
+        <text name="ui_gtf_setStone" text="GoTo Pedras: limiar (%)" />
+        <text name="ui_gtf_setCare" text="GoTo Aviso pneus de cuidado [!]" />
+        <text name="ui_gtf_off" text="Nao" />
+        <text name="ui_gtf_on" text="Sim" />
+        <text name="ui_gtf_ttN" text="Mostrar campo para adubar quando o nitrogenio estiver abaixo deste valor." />
+        <text name="ui_gtf_ttLime" text="Mostrar campo para calcario quando o pH estiver abaixo deste valor (Precision Farming)." />
+        <text name="ui_gtf_ttStone" text="Mostrar campo para recolher pedras a partir desta cobertura." />
+        <text name="ui_gtf_ttCare" text="Mostrar o aviso vermelho [!] quando a cultura seria destruida ao passar." />
+        <text name="ui_gtf_setLabels" text="GoTo Mostrar marcadores no mapa" />
+        <text name="ui_gtf_ttLabels" text="Mostrar ou ocultar os marcadores GoTo no mapa." />
+    </texts>
+</l10n>

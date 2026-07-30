@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<l10n>
+    <texts>
+        <text name="input_GOTONEXTFIELD_TOGGLE" text="Afficher le champ suivant" />
+        <text name="ui_gtf_noVehicle" text="Aucun vehicule" />
+        <text name="ui_gtf_noImplement" text="Aucun outil approprie" />
+        <text name="ui_gtf_noFarmlandManager" text="farmlandManager manquant" />
+        <text name="ui_gtf_autoloadNotConfigured" text="La remorque n'est pas configuree pour le chargement automatique (atelier)" />
+        <text name="ui_gtf_autoloadDisabled" text="Le chargement automatique est desactive sur ce vehicule (atelier)" />
+        <text name="ui_gtf_lbl_plow" text="Labour" />
+        <text name="ui_gtf_lbl_cultivator" text="Dechaumage" />
+        <text name="ui_gtf_lbl_sowing" text="Semis" />
+        <text name="ui_gtf_lbl_lime" text="Chaulage" />
+        <text name="ui_gtf_lbl_herbicide" text="Herbicide" />
+        <text name="ui_gtf_lbl_fertilizer" text="Fertilisation" />
+        <text name="ui_gtf_lbl_sprayer" text="Pulverisateur" />
+        <text name="ui_gtf_lbl_hoe" text="Binage" />
+        <text name="ui_gtf_lbl_harrow" text="Hersage" />
+        <text name="ui_gtf_lbl_mow" text="Fauchage" />
+        <text name="ui_gtf_lbl_harvest" text="Recolte" />
+        <text name="ui_gtf_lbl_windrow" text="Andainage" />
+        <text name="ui_gtf_lbl_tedder" text="Fanage" />
+        <text name="ui_gtf_lbl_baler" text="Pressage" />
+        <text name="ui_gtf_lbl_roller" text="Roulage" />
+        <text name="ui_gtf_lbl_mulch" text="Broyage" />
+        <text name="ui_gtf_lbl_stones" text="Pierres" />
+        <text name="ui_gtf_lbl_unknown" text="Inconnu" />
+        <text name="ui_gtf_headerBales" text="[%s] %d champs :" />
+        <text name="ui_gtf_moreFields" text="  ... +%d de plus" />
+        <text name="ui_gtf_noBalesOwnFields" text="Aucune balle sur vos propres champs" />
+        <text name="ui_gtf_noFieldExcluded" text="[%s] Aucun champ (%d masques)" />
+        <text name="ui_gtf_noFieldOwn" text="[%s] Aucun champ (propres : %d)" />
+        <text name="ui_gtf_hintExcluded" text=" | %d masques" />
+        <text name="ui_gtf_header" text="[%s] %d champs%s :" />
+        <text name="ui_gtf_own" text="prop." />
+        <text name="ui_gtf_ext" text="ext." />
+        <text name="ui_gtf_baleKindBoth" text="Balles" />
+        <text name="ui_gtf_baleKindRound" text="Balles rondes" />
+        <text name="ui_gtf_baleKindSquare" text="Balles carrees" />
+        <text name="ui_gtf_noLimeData" text="limeLevel=0" />
+        <text name="ui_gtf_noSprayData" text="sprayLvl=0" />
+        <text name="ui_gtf_stoneKatViel" text="BEAUCOUP !" />
+        <text name="ui_gtf_stoneKatViel2" text="beaucoup" />
+        <text name="ui_gtf_stoneKatMittel" text="moyen" />
+        <text name="ui_gtf_stoneKatWenig" text="peu" />
+        <text name="ui_gtf_excludedSeparator" text="  -- masques --" />
+        <text name="ui_gtf_legendBoth" text="Les deux" />
+        <text name="ui_gtf_hintSelectMode" text="Gauche = masquer/afficher  |  Droite = fait  |  Maintenir = quitter" />
+        <text name="ui_gtf_hintToggleFields" text="Maintenir la touche du mod : afficher/masquer les champs" />
+        <text name="ui_gtf_limeClientOnly" text="Chaux : fiable uniquement sur l'hote (client MP)" />
+        <text name="ui_gtf_mapLabelsHide" text="Masquer les etiquettes de champs" />
+        <text name="ui_gtf_mapLabelsShow" text="Afficher les etiquettes de champs" />
+        <text name="ui_gtf_confirmExclude" text="Masquer le champ %s definitivement ?" />
+        <text name="ui_gtf_confirmShow" text="Afficher de nouveau le champ %s ?" />
+        <text name="ui_gtf_confirmDone" text="Marquer le champ %s comme fait (jusqu'a la prochaine culture) ?" />
+        <text name="ui_gtf_confirmUndone" text="Afficher de nouveau le champ %s (annuler) ?" />
+        <text name="ui_gtf_doneMark" text="[fait]" />
+        <text name="ui_gtf_careWarn" text="[!]" />
+        <text name="ui_gtf_careLegend" text="[!] Pneus de soin requis" />
+        <text name="ui_gtf_settingsHeader" text="GoTo - Seuils d'affichage" />
+        <text name="ui_gtf_setN" text="GoTo Engrais: seuil N (kg/ha)" />
+        <text name="ui_gtf_setLime" text="GoTo Chaux: seuil pH" />
+        <text name="ui_gtf_setStone" text="GoTo Pierres: seuil (%)" />
+        <text name="ui_gtf_setCare" text="GoTo Alerte pneus de soin [!]" />
+        <text name="ui_gtf_off" text="Arret" />
+        <text name="ui_gtf_on" text="Marche" />
+        <text name="ui_gtf_ttN" text="Afficher le champ a fertiliser quand l'azote est sous cette valeur." />
+        <text name="ui_gtf_ttLime" text="Afficher le champ a chauler quand le pH est sous cette valeur (Precision Farming)." />
+        <text name="ui_gtf_ttStone" text="Afficher le champ a epierrer a partir de ce taux de pierres." />
+        <text name="ui_gtf_ttCare" text="Afficher l'alerte rouge [!] quand la culture serait detruite au passage." />
+        <text name="ui_gtf_setLabels" text="GoTo Afficher marqueurs carte" />
+        <text name="ui_gtf_ttLabels" text="Afficher ou masquer les marqueurs GoTo sur la carte." />
+    </texts>
+</l10n>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<l10n>
+    <texts>
+        <text name="input_GOTONEXTFIELD_TOGGLE" text="Naechstes Feld anzeigen" />
+        <text name="ui_gtf_noVehicle" text="Kein Fahrzeug" />
+        <text name="ui_gtf_noImplement" text="Kein passendes Geraet" />
+        <text name="ui_gtf_noFarmlandManager" text="farmlandManager fehlt" />
+        <text name="ui_gtf_autoloadNotConfigured" text="Anhaenger ist nicht als Autoload konfiguriert (Werkstatt)" />
+        <text name="ui_gtf_autoloadDisabled" text="Autoload ist an diesem Fahrzeug ausgeschaltet (Werkstatt)" />
+        <text name="ui_gtf_lbl_plow" text="Pfluegen" />
+        <text name="ui_gtf_lbl_cultivator" text="Grubbern" />
+        <text name="ui_gtf_lbl_sowing" text="Saeen" />
+        <text name="ui_gtf_lbl_lime" text="Kalken" />
+        <text name="ui_gtf_lbl_herbicide" text="Herbizid" />
+        <text name="ui_gtf_lbl_fertilizer" text="Duengen" />
+        <text name="ui_gtf_lbl_sprayer" text="Sprayer" />
+        <text name="ui_gtf_lbl_hoe" text="Hacken" />
+        <text name="ui_gtf_lbl_harrow" text="Striegeln" />
+        <text name="ui_gtf_lbl_mow" text="Maehen" />
+        <text name="ui_gtf_lbl_harvest" text="Ernten" />
+        <text name="ui_gtf_lbl_windrow" text="Schwaden" />
+        <text name="ui_gtf_lbl_tedder" text="Wenden" />
+        <text name="ui_gtf_lbl_baler" text="Pressen" />
+        <text name="ui_gtf_lbl_roller" text="Walzen" />
+        <text name="ui_gtf_lbl_mulch" text="Mulchen" />
+        <text name="ui_gtf_lbl_stones" text="Steine" />
+        <text name="ui_gtf_lbl_unknown" text="Unbekannt" />
+        <text name="ui_gtf_headerBales" text="[%s] %d Felder:" />
+        <text name="ui_gtf_moreFields" text="  ... +%d weitere" />
+        <text name="ui_gtf_noBalesOwnFields" text="Keine Ballen auf eigenen Feldern" />
+        <text name="ui_gtf_noFieldExcluded" text="[%s] Kein Feld (%d ausgeblendet)" />
+        <text name="ui_gtf_noFieldOwn" text="[%s] Kein Feld (eigene: %d)" />
+        <text name="ui_gtf_hintExcluded" text=" | %d ausgebl." />
+        <text name="ui_gtf_header" text="[%s] %d Felder%s:" />
+        <text name="ui_gtf_own" text="eigen" />
+        <text name="ui_gtf_ext" text="fremd" />
+        <text name="ui_gtf_baleKindBoth" text="Ballen" />
+        <text name="ui_gtf_baleKindRound" text="Rundballen" />
+        <text name="ui_gtf_baleKindSquare" text="Quaderballen" />
+        <text name="ui_gtf_noLimeData" text="limeLevel=0" />
+        <text name="ui_gtf_noSprayData" text="sprayLvl=0" />
+        <text name="ui_gtf_stoneKatViel" text="VIEL!" />
+        <text name="ui_gtf_stoneKatViel2" text="viel" />
+        <text name="ui_gtf_stoneKatMittel" text="mittel" />
+        <text name="ui_gtf_stoneKatWenig" text="wenig" />
+        <text name="ui_gtf_excludedSeparator" text="  -- ausgeblendet --" />
+        <text name="ui_gtf_legendBoth" text="Beide" />
+        <text name="ui_gtf_hintSelectMode" text="Links = aus-/einblenden  |  Rechts = erledigt  |  Taste halten = Modus verlassen" />
+        <text name="ui_gtf_hintToggleFields" text="Mod-Taste halten: Felder aus-/einblenden" />
+        <text name="ui_gtf_limeClientOnly" text="Kalk: nur auf dem Host zuverlaessig (MP-Client)" />
+        <text name="ui_gtf_mapLabelsHide" text="Feld-Labels ausblenden" />
+        <text name="ui_gtf_mapLabelsShow" text="Feld-Labels einblenden" />
+        <text name="ui_gtf_confirmExclude" text="Feld %s dauerhaft ausblenden?" />
+        <text name="ui_gtf_confirmShow" text="Feld %s wieder einblenden?" />
+        <text name="ui_gtf_confirmDone" text="Feld %s als erledigt quittieren (bis zur naechsten Frucht)?" />
+        <text name="ui_gtf_confirmUndone" text="Feld %s wieder anzeigen (Quittung aufheben)?" />
+        <text name="ui_gtf_doneMark" text="[erledigt]" />
+        <text name="ui_gtf_careWarn" text="[!]" />
+        <text name="ui_gtf_careLegend" text="[!] Pflegereifen noetig" />
+        <text name="ui_gtf_settingsHeader" text="GoTo - Anzeige-Schwellen" />
+        <text name="ui_gtf_setN" text="GoTo Duenger: N-Schwelle (kg/ha)" />
+        <text name="ui_gtf_setLime" text="GoTo Kalk: pH-Schwelle" />
+        <text name="ui_gtf_setStone" text="GoTo Steine: Schwelle (%)" />
+        <text name="ui_gtf_setCare" text="GoTo Pflegereifen-Warnung [!]" />
+        <text name="ui_gtf_off" text="Aus" />
+        <text name="ui_gtf_on" text="An" />
+        <text name="ui_gtf_ttN" text="Feld zum Duengen anzeigen, wenn Stickstoff unter diesem Wert liegt." />
+        <text name="ui_gtf_ttLime" text="Feld zum Kalken anzeigen, wenn pH unter diesem Wert liegt (nur mit Precision Farming)." />
+        <text name="ui_gtf_ttStone" text="Feld zum Steinesammeln anzeigen ab dieser Steinbedeckung." />
+        <text name="ui_gtf_ttCare" text="Rote [!]-Warnung anzeigen, wenn die Frucht beim Befahren zerstoert wuerde." />
+        <text name="ui_gtf_setLabels" text="GoTo Karten-Marker anzeigen" />
+        <text name="ui_gtf_ttLabels" text="GoTo-Feldmarkierungen auf der Karte ein-/ausblenden." />
+    </texts>
+</l10n>
