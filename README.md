@@ -5,6 +5,11 @@ Gerät bearbeitet werden soll — und warum. Für Farming Simulator 25.
 
 ![Mod-Icon](modIcon.png)
 
+> [!IMPORTANT]
+> 🔀 **Dieser Mod wird demnächst in [FarmAssistant](https://github.com/LazyChilla/FS25_FarmAssistant) integriert** und als eigenständiger Mod eingestellt — die Funktion bleibt dir erhalten, künftig gebündelt im Dach-Mod FarmAssistant. Bis zur Umstellung kannst du GoToNextField ganz normal weiter nutzen und herunterladen.
+>
+> 🔀 **This mod will soon be merged into [FarmAssistant](https://github.com/LazyChilla/FS25_FarmAssistant)** and retired as a standalone mod — the feature stays, bundled from now on in the FarmAssistant umbrella mod. Until the switch, you can keep using and downloading GoToNextField as usual.
+
 ---
 
 ## Was der Mod macht
